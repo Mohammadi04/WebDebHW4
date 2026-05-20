@@ -37,5 +37,5 @@ mongoose
     })
     .catch((err) => {
         console.error("MongoB connection error: ", err.message);
-        process,exit(1);
+        process.exit(1);
     });
